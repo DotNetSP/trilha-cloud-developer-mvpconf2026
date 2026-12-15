@@ -28,7 +28,7 @@ Palestrantes:
 - **Vinicius Moura (Microsoft MVP)**
 - **Milton Camara (Microsoft MVP)**
 
-Tecnologias abordadas: **API Gateways, Azure API Management, OpenAPI, .NET, ASP.NET Core, Segurança em APIs, Microsoft Entra ID, REST APIs, SOAP XML, Redis, Cloud Computing, DevSecOps, Containers, Inteligência Artificial, MCP...**
+Tecnologias abordadas: **Inteligência Artificial, Microsoft Foundry, Google Vertex, Grok, Kubernetes, Azure Kubernetes Service, Dapr, .NET, C#, Microservices, Cloud Native, CNCF, Arquitetura de Soluções, LLMs, Azure DevOps, CI/CD, DevOps, Docker, Docker Compose, OpenTelemetry, Grafana, Grafana Cloud, Tempo, Loki, Prometheus, Langfuse, Java, Javascript/Node, Python, Go, Rust...**
 
 Público: **7 pessoas**
 
