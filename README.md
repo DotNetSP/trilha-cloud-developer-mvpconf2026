@@ -32,11 +32,11 @@ Tecnologias abordadas: **API Gateways, Azure API Management, OpenAPI, .NET, ASP.
 
 Público: **?? pessoas**
 
-Para acessar todas as fotos desta apresentação clique neste [**link**](img/20-api-gateways/).
+Para acessar todas as fotos desta apresentação clique neste [**link**](img/17-dapr-ia/).
 
-![API Gateways 1](img/20-api-gateways/api-gateways-16.jpg)
+![Dapr IA 1](img/17-dapr-ia/renato-vinicius-milton-01.jpeg)
 
-![API Gateways 2](img/20-api-gateways/api-gateways-31.jpg)
+![Dapr IA 2](img/17-dapr-ia/renato-vinicius-milton-09.jpeg)
 
 ---
 
