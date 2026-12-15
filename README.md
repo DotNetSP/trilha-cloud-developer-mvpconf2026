@@ -30,7 +30,7 @@ Palestrantes:
 
 Tecnologias abordadas: **API Gateways, Azure API Management, OpenAPI, .NET, ASP.NET Core, Segurança em APIs, Microsoft Entra ID, REST APIs, SOAP XML, Redis, Cloud Computing, DevSecOps, Containers, Inteligência Artificial, MCP...**
 
-Público: **?? pessoas**
+Público: **7 pessoas**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/17-dapr-ia/).
 
