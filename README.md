@@ -20,6 +20,7 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/14-
 
 ![Dapr Microservices 2](img/14-dapr-microservices/dapr-microservices-02.jpeg)
 
+---
 
 ### Soluções de Inteligência Artificial em Kubernetes com Dapr: da implementação ao deployment!
 
