@@ -3,6 +3,7 @@ Fotos e informações das apresentações da trilha de Cloud &amp; Developer do 
 
 14 a 17 pessoas na palestra de OpenTelemetry
 
+---
 
 ### Dapr + Microservices: descomplicando a implementação de aplicações com building blocks!
 
