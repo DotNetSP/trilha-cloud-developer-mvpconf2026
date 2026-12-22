@@ -29,7 +29,7 @@ Palestrantes:
 
 Tecnologias abordadas: **Containers, Microservices, Mensageria, Kubernetes, KEDA, Azure Kubernetes Service, Azure Queue Storage, RabbitMQ, Apache Kafka, Azure Service Bus, Azure Event Hubs, Grafana, Prometheus, Azure Managed Grafana, Azure Managed Prometheus, k9s, Linux, Azure Monitor...**
 
-Público: **?? pessoas**
+Público: **24 pessoas**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/11-microservices-msg-keda/).
 
