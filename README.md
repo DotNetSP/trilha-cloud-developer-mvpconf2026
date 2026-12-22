@@ -24,7 +24,7 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/09-
 ### Microservices, Mensageria e Escalabilidade com Azure + Kubernetes + KEDA
 
 Palestrantes:
-- **Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champiion, APIsec U Ambassador, MTAC)**
+- **Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APIsec U Ambassador, MTAC)**
 - **Diego Matos (Microsoft MVP)**
 
 Tecnologias abordadas: **Containers, Microservices, Mensageria, Kubernetes, KEDA, Azure Kubernetes Service, Azure Queue Storage, RabbitMQ, Apache Kafka, Azure Service Bus, Azure Event Hubs, Grafana, Prometheus, Azure Managed Grafana, Azure Managed Prometheus, k9s, Linux, Azure Monitor...**
@@ -42,7 +42,7 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/11-
 ### Dapr + Microservices: descomplicando a implementação de aplicações com building blocks!
 
 Palestrantes:
-- **Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champiion, APIsec U Ambassador, MTAC)**
+- **Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APIsec U Ambassador, MTAC)**
 - **Bruno Brito (Microsoft MVP, Docker Captain)**
 
 Tecnologias abordadas: **Microservices, Containers, Kubernetes, Cloud Computing, Cloud Native, Dapr, Docker, Engenharia de Software, Observabilidade, Monitoramento, Redis, PostgreSQL, Inteligência Artificial, .NET, C#, ASP.NET Core, Microsoft Azure, Grafana, Prometheus, Tempo, OpenTelemetry, Loki, Azure Container Apps, Java, Node.js, Python, Linux...**
@@ -60,7 +60,7 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/14-
 ### Soluções de Inteligência Artificial em Kubernetes com Dapr: da implementação ao deployment!
 
 Palestrantes:
-- **Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champiion, APIsec U Ambassador, MTAC)**
+- **Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APIsec U Ambassador, MTAC)**
 - **Vinicius Moura (Microsoft MVP)**
 - **Milton Camara (Microsoft MVP)**
 
