@@ -15,9 +15,9 @@ Público: **17 pessoas**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/09-otel/).
 
-![OpenTelemetry 1](img/14-dapr-microservices/dapr-microservices-01.jpeg)
+![OpenTelemetry 1](img/09-otel/otel-03.jpg)
 
-![OpenTelemetry 2](img/14-dapr-microservices/dapr-microservices-02.jpeg)
+![OpenTelemetry 2](img/09-otel/otel-21.jpeg)
 
 ---
 
