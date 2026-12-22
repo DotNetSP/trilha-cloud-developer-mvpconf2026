@@ -33,9 +33,9 @@ Público: **?? pessoas**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/11-microservices-msg-keda/).
 
-![Mensageria KEDA 1](img/14-dapr-microservices/dapr-microservices-01.jpeg)
+![Mensageria KEDA 1](img/11-microservices-msg-keda/keda-07.jpeg)
 
-![Mensageria KEDA 2](img/14-dapr-microservices/dapr-microservices-02.jpeg)
+![Mensageria KEDA 2](img/11-microservices-msg-keda/keda-12.jpeg)
 
 ---
 
