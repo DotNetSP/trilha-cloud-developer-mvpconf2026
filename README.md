@@ -1,7 +1,23 @@
 # trilha-cloud-developer-mvpconf2026
 Fotos e informações das apresentações da trilha de Cloud &amp; Developer do MVP Conference 2026.
 
-14 a 17 pessoas na palestra de OpenTelemetry
+---
+
+### OpenTelemetry em Produção: o que ninguém te conta nos tutoriais!
+
+Palestrantes:
+- **Danrlei Souza (Grafana Champion)**
+- **Ezequiel de Souza Barros (DevOps Engineer)**
+
+Tecnologias abordadas: **OpenTelemetry, Grafana, Cloud Native, Kubernetes, Prometheus, Loki, Tempo, Observabilidade, Monitoramento, OpenTelemetry Collector...**
+
+Público: **17 pessoas**
+
+Para acessar todas as fotos desta apresentação clique neste [**link**](img/09-otel/).
+
+![OpenTelemetry 1](img/14-dapr-microservices/dapr-microservices-01.jpeg)
+
+![OpenTelemetry 2](img/14-dapr-microservices/dapr-microservices-02.jpeg)
 
 ---
 
