@@ -41,15 +41,13 @@ Palestrantes:
 - **Renicius Pagotto (Microsoft MVP)**
 - **Ana Manzan (Microsoft MVP)**
 
-Tecnologias e tópicos abordados: **??????????????? Azure Kubernetes Service, Kubernetes, Linux, Azure VMs, Azure Monitor, Containers, Observabilidade, DevOps, Infraestrutura em Nuvem, Cybersecurity...**
+Tecnologias e tópicos abordados: **Azure App Configuration, Gerenciamento de Configurações, Feature Flags, Azure Key Vault, Azure Well-Architected Framework, Azure App Configuration, .NET, C#, ASP.NET Core, Java, Node.js, Python, Cybersecurity...**
 
 Público: **3 pessoas**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/10-azure-app-configuration/).
 
 ![Azure App Configuration 1](img/22-escalando-aks/renicius-ana-01.jpeg)
-
-![Azure App Configuration 2](img/22-escalando-aks/renicius-ana-03.jpeg)
 
 ---
 
@@ -68,6 +66,14 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/11-
 ![Mensageria KEDA 1](img/11-microservices-msg-keda/keda-07.jpeg)
 
 ![Mensageria KEDA 2](img/11-microservices-msg-keda/keda-12.jpeg)
+
+---
+
+12
+
+---
+
+13
 
 ---
 
