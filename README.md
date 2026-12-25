@@ -99,9 +99,9 @@ AZURE KEY VAULT
 
 Palestrante: **João Paulo Antunes**
 
-Tecnologias e tópicos abordados: **????????????????????? Microsoft Entra External ID, Cybersecurity, Multifactor Authentication (MFA), Conditional Access, Microsoft Graph API, Autenticação, Autorização, Web Applications, JWT, .NET, C#, ASP.NET Core, Java, Node.js, Microsoft Azure...**
+Tecnologias e tópicos abordados: **Azure Key Vault, Gerenciamento de Secrets, RBAC, Azure App Configuration, Cybersecurity, .NET, C#, ASP.NET Core, Java, Node.js, Microsoft Azure services...**
 
-Público: **?? pessoas**
+Público: **8 pessoas**
 
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/15-azure-key-vault/).
@@ -116,7 +116,7 @@ EXTERNAL ENTRA ID
 
 Palestrante: **Carlos Erutan**
 
-Tecnologias e tópicos abordados: **Microsoft Entra External ID, Cybersecurity, Multifactor Authentication (MFA), Conditional Access, Microsoft Graph API, Autenticação, Autorização, Web Applications, JWT, .NET, C#, ASP.NET Core, Java, Node.js, Microsoft Azure...**
+Tecnologias e tópicos abordados: **Microsoft Entra External ID, Cybersecurity, Multifactor Authentication (MFA), Conditional Access, Microsoft Graph API, Autenticação, Autorização, Web Applications, JWT, .NET, C#, ASP.NET Core, Java, Node.js, Microsoft Azure services...**
 
 Público: **12 pessoas**
 
