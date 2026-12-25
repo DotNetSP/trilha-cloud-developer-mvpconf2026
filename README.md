@@ -9,7 +9,7 @@ Palestrantes:
 - **Danrlei Souza (Grafana Champion)**
 - **Ezequiel de Souza Barros (DevOps Engineer)**
 
-Tecnologias abordadas: **OpenTelemetry, Grafana, Cloud Native, Kubernetes, Prometheus, Loki, Tempo, Observabilidade, Monitoramento, OpenTelemetry Collector...**
+Tecnologias e tópicos abordados: **OpenTelemetry, Grafana, Cloud Native, Kubernetes, Prometheus, Loki, Tempo, Observabilidade, Monitoramento, OpenTelemetry Collector...**
 
 Público: **17 pessoas**
 
@@ -27,7 +27,7 @@ Palestrantes:
 - **Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APIsec U Ambassador, MTAC)**
 - **Diego Matos (Microsoft MVP)**
 
-Tecnologias abordadas: **Containers, Microservices, Mensageria, Kubernetes, KEDA, Azure Kubernetes Service, Azure Queue Storage, RabbitMQ, Apache Kafka, Azure Service Bus, Azure Event Hubs, Grafana, Prometheus, Azure Managed Grafana, Azure Managed Prometheus, k9s, Linux, Azure Monitor...**
+Tecnologias e tópicos abordados: **Containers, Microservices, Mensageria, Kubernetes, KEDA, Azure Kubernetes Service, Azure Queue Storage, RabbitMQ, Apache Kafka, Azure Service Bus, Azure Event Hubs, Grafana, Prometheus, Azure Managed Grafana, Azure Managed Prometheus, k9s, Linux, Azure Monitor...**
 
 Público: **24 pessoas**
 
@@ -45,7 +45,7 @@ Palestrantes:
 - **Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APIsec U Ambassador, MTAC)**
 - **Bruno Brito (Microsoft MVP, Docker Captain)**
 
-Tecnologias abordadas: **Microservices, Containers, Kubernetes, Cloud Computing, Cloud Native, Dapr, Docker, Engenharia de Software, Observabilidade, Monitoramento, Redis, PostgreSQL, Inteligência Artificial, .NET, C#, ASP.NET Core, Microsoft Azure, Grafana, Prometheus, Tempo, OpenTelemetry, Loki, Azure Container Apps, Java, Node.js, Python, Linux...**
+Tecnologias e tópicos abordados: **Microservices, Containers, Kubernetes, Cloud Computing, Cloud Native, Dapr, Docker, Engenharia de Software, Observabilidade, Monitoramento, Redis, PostgreSQL, Inteligência Artificial, .NET, C#, ASP.NET Core, Microsoft Azure, Grafana, Prometheus, Tempo, OpenTelemetry, Loki, Azure Container Apps, Java, Node.js, Python, Linux...**
 
 Público: **9 pessoas**
 
@@ -64,7 +64,7 @@ Palestrantes:
 - **Vinicius Moura (Microsoft MVP)**
 - **Milton Camara (Microsoft MVP)**
 
-Tecnologias abordadas: **Inteligência Artificial, Microsoft Foundry, Google Vertex, Grok, Kubernetes, Azure Kubernetes Service, Dapr, .NET, C#, Microservices, Cloud Native, CNCF, Arquitetura de Soluções, LLMs, Azure DevOps, CI/CD, DevOps, Docker, Docker Compose, OpenTelemetry, Grafana, Grafana Cloud, Tempo, Loki, Prometheus, Langfuse, Java, Javascript/Node, Python, Go, Rust...**
+Tecnologias e tópicos abordados: **Inteligência Artificial, Microsoft Foundry, Google Vertex, Grok, Kubernetes, Azure Kubernetes Service, Dapr, .NET, C#, Microservices, Cloud Native, CNCF, Arquitetura de Soluções, LLMs, Azure DevOps, CI/CD, DevOps, Docker, Docker Compose, OpenTelemetry, Grafana, Grafana Cloud, Tempo, Loki, Prometheus, Langfuse, Java, Javascript/Node, Python, Go, Rust...**
 
 Público: **7 pessoas**
 
@@ -80,7 +80,7 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/17-
 
 Palestrante: **Rodrigo Tavares (Microsoft MVP)**
 
-Tecnologias abordadas: **Azure Front Door, Azure Web Application Firewall, Segurança, Azure VMs, Azure App Service, Azure Regions ???? Inteligência Artificial, Microsoft Foundry, Google Vertex, Grok, Kubernetes, Azure Kubernetes Service, Dapr, .NET, C#, Microservices, Cloud Native, CNCF, Arquitetura de Soluções, LLMs, Azure DevOps, CI/CD, DevOps, Docker, Docker Compose, OpenTelemetry, Grafana, Grafana Cloud, Tempo, Loki, Prometheus, Langfuse, Java, Javascript/Node, Python, Go, Rust...**
+Tecnologias e tópicos abordados: **Azure Front Door, Load Balancing, CDN Azure Web Application Firewall, Segurança, Azure VMs, Azure App Service, Azure Regions, RBAC, Azure Private Links ???? Inteligência Artificial, Microsoft Foundry, Google Vertex, Grok, Kubernetes, Azure Kubernetes Service, Dapr, .NET, C#, Microservices, Cloud Native, CNCF, Arquitetura de Soluções, LLMs, Azure DevOps, CI/CD, DevOps, Docker, Docker Compose, OpenTelemetry, Grafana, Grafana Cloud, Tempo, Loki, Prometheus, Langfuse, Java, Javascript/Node, Python, Go, Rust...**
 
 Público: **6 pessoas**
 
