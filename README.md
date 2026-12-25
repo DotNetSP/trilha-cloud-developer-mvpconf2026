@@ -103,12 +103,11 @@ Tecnologias e tópicos abordados: **Azure Key Vault, Gerenciamento de Secrets, R
 
 Público: **8 pessoas**
 
-
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/15-azure-key-vault/).
 
-![Azure Key Vault 1](img/16-external-entra-id/external-entra-id-02.jpeg)
+![Azure Key Vault 1](img/15-azure-key-vault/azure-key-vault-12.jpeg)
 
-![Azure Key Vault 2](img/16-external-entra-id/external-entra-id-05.jpeg)
+![Azure Key Vault 2](img/15-azure-key-vault/azure-key-vault-13.jpeg)
 
 ---
 
