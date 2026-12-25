@@ -103,7 +103,7 @@ EXTERNAL ENTRA ID
 
 Palestrante: **Carlos Erutan**
 
-Tecnologias e tópicos abordados: **Microsoft Entra External ID, Cybersecurity, Multifactor Authentication (MFA), Conditional Access, Graph API, ????????????????? Microservices, Containers, Kubernetes, Cloud Computing, Cloud Native, Dapr, Docker, Engenharia de Software, Observabilidade, Monitoramento, Redis, PostgreSQL, Inteligência Artificial, .NET, C#, ASP.NET Core, Microsoft Azure, Grafana, Prometheus, Tempo, OpenTelemetry, Loki, Azure Container Apps, Java, Node.js, Python, Linux...**
+Tecnologias e tópicos abordados: **Microsoft Entra External ID, Cybersecurity, Multifactor Authentication (MFA), Conditional Access, Microsoft Graph API, Autenticação, Autorização, Web Applications, JWT, .NET, C#, ASP.NET Core, Java, Node.js, Microsoft Azure...**
 
 Público: **?? pessoas**
 
