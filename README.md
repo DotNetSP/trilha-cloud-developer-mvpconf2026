@@ -113,7 +113,7 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/15-
 
 ---
 
-EXTERNAL ENTRA ID
+### Uma identidade, três aplicações: SSO multicanal com Microsoft Entra External ID
 
 Palestrante: **Carlos Erutan Gomes Ferreira**
 
