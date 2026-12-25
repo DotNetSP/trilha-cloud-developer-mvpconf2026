@@ -104,7 +104,7 @@ Palestrantes:
 
 Tecnologias e tópicos abordados: **Kubernetes, kind, Azure DevOps, Azure Pipelines, Git, .NET, Testes de Integração, Linux, DevOps, Testes de Software, Microsoft Azure, Cloud Native...**
 
-Público: **?? pessoas**
+Público: **6 pessoas**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/20-kind/).
 
