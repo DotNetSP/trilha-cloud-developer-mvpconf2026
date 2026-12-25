@@ -80,7 +80,7 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/17-
 
 Palestrante: **Rodrigo Tavares (Microsoft MVP)**
 
-Tecnologias abordadas: **Azure Front Door, Azure Web Application Firewall, Azure VMs, Azure App Service ???? Inteligência Artificial, Microsoft Foundry, Google Vertex, Grok, Kubernetes, Azure Kubernetes Service, Dapr, .NET, C#, Microservices, Cloud Native, CNCF, Arquitetura de Soluções, LLMs, Azure DevOps, CI/CD, DevOps, Docker, Docker Compose, OpenTelemetry, Grafana, Grafana Cloud, Tempo, Loki, Prometheus, Langfuse, Java, Javascript/Node, Python, Go, Rust...**
+Tecnologias abordadas: **Azure Front Door, Azure Web Application Firewall, Segurança, Azure VMs, Azure App Service, Azure Regions ???? Inteligência Artificial, Microsoft Foundry, Google Vertex, Grok, Kubernetes, Azure Kubernetes Service, Dapr, .NET, C#, Microservices, Cloud Native, CNCF, Arquitetura de Soluções, LLMs, Azure DevOps, CI/CD, DevOps, Docker, Docker Compose, OpenTelemetry, Grafana, Grafana Cloud, Tempo, Loki, Prometheus, Langfuse, Java, Javascript/Node, Python, Go, Rust...**
 
 Público: **6 pessoas**
 
