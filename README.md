@@ -101,8 +101,11 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/14-
 
 EXTERNAL ENTRA ID
 
-Tecnologias e tópicos abordados: **Graph API, ????????????????? Microservices, Containers, Kubernetes, Cloud Computing, Cloud Native, Dapr, Docker, Engenharia de Software, Observabilidade, Monitoramento, Redis, PostgreSQL, Inteligência Artificial, .NET, C#, ASP.NET Core, Microsoft Azure, Grafana, Prometheus, Tempo, OpenTelemetry, Loki, Azure Container Apps, Java, Node.js, Python, Linux...**
+Palestrante: **Carlos Erutan**
 
+Tecnologias e tópicos abordados: **Microsoft Entra External ID, Cybersecurity, Graph API, ????????????????? Microservices, Containers, Kubernetes, Cloud Computing, Cloud Native, Dapr, Docker, Engenharia de Software, Observabilidade, Monitoramento, Redis, PostgreSQL, Inteligência Artificial, .NET, C#, ASP.NET Core, Microsoft Azure, Grafana, Prometheus, Tempo, OpenTelemetry, Loki, Azure Container Apps, Java, Node.js, Python, Linux...**
+
+Público: **7 pessoas**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/16-external-entra-id/).
 
