@@ -95,6 +95,14 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/14-
 
 ---
 
+15
+
+---
+
+16
+
+---
+
 ### Soluções de Inteligência Artificial em Kubernetes com Dapr: da implementação ao deployment!
 
 Palestrantes:
