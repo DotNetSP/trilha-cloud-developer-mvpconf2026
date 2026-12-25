@@ -37,7 +37,7 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/09-
 
 ---
 
-AZURE APP CONFIGURATION
+### Descomplicando o Azure App Configuration: configurações centralizadas e Feature Flags
 
 Palestrantes:
 - **Renicius Pagotto (Microsoft MVP)**
