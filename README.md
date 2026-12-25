@@ -140,8 +140,8 @@ Tecnologias e tópicos abordados: **Microsoft Entra ID, Microsoft Azure, Managed
 
 Público: **?? pessoas**
 
-Para acessar todas as fotos desta apresentação clique neste [**link**](img/01-managed-identity/).
+Para acessar todas as fotos desta apresentação clique neste [**link**](img/22-escalando-aks/).
 
-![Managed Identity 1](img/01-managed-identity/managed-identity-28.jpg)
+![Escalando AKS 1](img/01-managed-identity/managed-identity-28.jpg)
 
-![Managed Identity 2](img/01-managed-identity/managed-identity-21.jpg)
+![Escalando AKS 2](img/01-managed-identity/managed-identity-21.jpg)
