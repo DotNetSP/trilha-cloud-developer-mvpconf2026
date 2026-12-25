@@ -5,7 +5,15 @@ Fotos e informações das apresentações da trilha de Cloud &amp; Developer do 
 
 KEDA RABBITMQ
 
+Tecnologias e tópicos abordados: **Containers, Microservices, Mensageria, Kubernetes, KEDA, Azure Kubernetes Service, RabbitMQ, Linux, Azure Monitor...**
 
+Público: **6 pessoas**
+
+Para acessar todas as fotos desta apresentação clique neste [**link**](img/04-keda-rabbitmq/).
+
+![KEDA RabbitMQ 1](img/04-keda-rabbitmq/keda-rabbitmq-05.jpeg)
+
+![KEDA RabbitMQ 2](img/04-keda-rabbitmq/keda-rabbitmq-06.jpeg)
 
 ---
 
