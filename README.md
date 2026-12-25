@@ -11,6 +11,9 @@ Fotos e informações das apresentações da trilha de Cloud &amp; Developer do 
 
 Palestrante: **Gustavo Bellini Bigardi (Microsoft MVP)**
 
+3
+
+6
 
 ---
 
