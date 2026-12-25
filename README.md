@@ -97,6 +97,12 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/14-
 
 AZURE KEY VAULT
 
+Palestrante: **João Paulo Antunes**
+
+Tecnologias e tópicos abordados: **????????????????????? Microsoft Entra External ID, Cybersecurity, Multifactor Authentication (MFA), Conditional Access, Microsoft Graph API, Autenticação, Autorização, Web Applications, JWT, .NET, C#, ASP.NET Core, Java, Node.js, Microsoft Azure...**
+
+Público: **?? pessoas**
+
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/15-azure-key-vault/).
 
