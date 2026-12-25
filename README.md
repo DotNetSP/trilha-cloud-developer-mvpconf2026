@@ -102,11 +102,11 @@ Palestrantes:
 - **Diego Matos (Microsoft MVP)**
 - **Eduardo Rezende**
 
-Tecnologias e tópicos abordados: **xxxxxxxx**
+Tecnologias e tópicos abordados: **Kubernetes, kind, Azure DevOps, Azure Pipelines, Git, .NET, Testes de Integração, Linux, DevOps, Testes de Software...**
 
 Público: **?? pessoas**
 
-Para acessar todas as fotos desta apresentação clique neste [**link**](img/01-managed-identity/).
+Para acessar todas as fotos desta apresentação clique neste [**link**](img/20-kind/).
 
 ![Managed Identity 1](img/01-managed-identity/managed-identity-28.jpg)
 
