@@ -47,7 +47,7 @@ Público: **3 pessoas**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/10-azure-app-configuration/).
 
-![Azure App Configuration 1](img/10-azure-app-configuration/)
+![Azure App Configuration 1](img/10-azure-app-configuration/azure-app-configuration-01.jpeg)
 
 ---
 
