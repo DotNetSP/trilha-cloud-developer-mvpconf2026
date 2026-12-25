@@ -105,7 +105,7 @@ Palestrante: **Carlos Erutan**
 
 Tecnologias e tópicos abordados: **Microsoft Entra External ID, Cybersecurity, Multifactor Authentication (MFA), Conditional Access, Microsoft Graph API, Autenticação, Autorização, Web Applications, JWT, .NET, C#, ASP.NET Core, Java, Node.js, Microsoft Azure...**
 
-Público: **?? pessoas**
+Público: **12 pessoas**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/16-external-entra-id/).
 
