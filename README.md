@@ -136,7 +136,7 @@ Palestrantes:
 - **Renicius Pagotto (Microsoft MVP)**
 - **Ana Manzan (Microsoft MVP)**
 
-Tecnologias e tópicos abordados: **Azure Kubernetes Service, Kubernetes, Linux, Azure VMs, Azure Monitor, Containers, Observabilidade ?????????????????????????? Microsoft Entra ID, Microsoft Azure, Managed Identity, Cybersecurity...**
+Tecnologias e tópicos abordados: **Azure Kubernetes Service, Kubernetes, Linux, Azure VMs, Azure Monitor, Containers, Observabilidade, DevOps, Infraestrutura em Nuvem, Cybersecurity...**
 
 Público: **3 pessoas**
 
