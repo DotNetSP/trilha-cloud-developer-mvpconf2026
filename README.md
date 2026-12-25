@@ -3,6 +3,12 @@ Fotos e informações das apresentações da trilha de Cloud &amp; Developer do 
 
 ---
 
+KEDA RABBITMQ
+
+
+
+---
+
 ### OpenTelemetry em Produção: o que ninguém te conta nos tutoriais!
 
 Palestrantes:
