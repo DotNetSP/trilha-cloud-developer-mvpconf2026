@@ -102,15 +102,11 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/14-
 EXTERNAL ENTRA ID
 
 
-Para acessar todas as fotos desta apresentação clique neste [**link**](img/14-dapr-microservices/).
+Para acessar todas as fotos desta apresentação clique neste [**link**](img/16-external-entra-id/).
 
-![External Entra ID 1](img/14-dapr-microservices/dapr-microservices-01.jpeg)
+![External Entra ID 1](img/16-external-entra-id/external-entra-id-02.jpeg)
 
-![External Entra ID 2](img/14-dapr-microservices/dapr-microservices-02.jpeg)
-
-2
-
-5
+![External Entra ID 2](img/16-external-entra-id/external-entra-id-05.jpeg)
 
 ---
 
