@@ -95,7 +95,14 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/14-
 
 ---
 
-15
+AZURE KEY VAULT
+
+
+Para acessar todas as fotos desta apresentação clique neste [**link**](img/15-azure-key-vault/).
+
+![Azure Key Vault 1](img/16-external-entra-id/external-entra-id-02.jpeg)
+
+![Azure Key Vault 2](img/16-external-entra-id/external-entra-id-05.jpeg)
 
 ---
 
