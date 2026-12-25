@@ -92,9 +92,9 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/18-
 
 ---
 
+PALESTRA DO RENYO AQUI...
 
-
-
+---
 
 ### Implementando testes de integração para ambientes Kubernetes com kind + Azure DevOps
 
@@ -102,15 +102,15 @@ Palestrantes:
 - **Diego Matos (Microsoft MVP)**
 - **Eduardo Rezende**
 
-Tecnologias e tópicos abordados: **Kubernetes, kind, Azure DevOps, Azure Pipelines, Git, .NET, Testes de Integração, Linux, DevOps, Testes de Software...**
+Tecnologias e tópicos abordados: **Kubernetes, kind, Azure DevOps, Azure Pipelines, Git, .NET, Testes de Integração, Linux, DevOps, Testes de Software, Microsoft Azure, Cloud Native...**
 
 Público: **?? pessoas**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/20-kind/).
 
-![Managed Identity 1](img/01-managed-identity/managed-identity-28.jpg)
+![kind Azure DevOps 1](img/20-kind/diego-eduardo-11.jpeg)
 
-![Managed Identity 2](img/01-managed-identity/managed-identity-21.jpg)
+![kind Azure DevOps 2](img/20-kind/diego-eduardo-15.jpeg)
 
 ---
 
