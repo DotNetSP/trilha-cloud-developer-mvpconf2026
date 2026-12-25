@@ -142,6 +142,6 @@ Público: **3 pessoas**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/22-escalando-aks/).
 
-![Escalando AKS 1](img/01-managed-identity/managed-identity-28.jpg)
+![Escalando AKS 1](img/22-escalando-aks/renicius-ana-01.jpeg)
 
-![Escalando AKS 2](img/01-managed-identity/managed-identity-21.jpg)
+![Escalando AKS 2](img/22-escalando-aks/renicius-ana-03.jpeg)
