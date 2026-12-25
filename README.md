@@ -3,7 +3,9 @@ Fotos e informações das apresentações da trilha de Cloud &amp; Developer do 
 
 ---
 
-KEDA RABBITMQ
+### Kubernetes + KEDA: Troubleshooting de autoscaling em workers de fila
+
+Palestrante: **Deivid Ferraz das Neves**
 
 Tecnologias e tópicos abordados: **Containers, Microservices, Mensageria, Kubernetes, KEDA, Azure Kubernetes Service, RabbitMQ, Linux, Azure Monitor...**
 
