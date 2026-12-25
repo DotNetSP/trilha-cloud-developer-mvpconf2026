@@ -7,7 +7,10 @@ Fotos e informações das apresentações da trilha de Cloud &amp; Developer do 
 
 ---
 
-2
+### FinOps para Arquitetos e Devs: como construir em Azure sem explodir o orçamento
+
+Palestrante: **Gustavo Bellini Bigardi (Microsoft MVP)**
+
 
 ---
 
