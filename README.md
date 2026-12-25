@@ -97,7 +97,7 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/14-
 
 ---
 
-AZURE KEY VAULT
+### Gerenciamento de configurações sensíveis com Azure Key Vault
 
 Palestrante: **João Paulo Antunes**
 
@@ -115,7 +115,7 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/15-
 
 EXTERNAL ENTRA ID
 
-Palestrante: **Carlos Erutan**
+Palestrante: **Carlos Erutan Gomes Ferreira**
 
 Tecnologias e tópicos abordados: **Microsoft Entra External ID, Cybersecurity, Multifactor Authentication (MFA), Conditional Access, Microsoft Graph API, Autenticação, Autorização, Web Applications, JWT, .NET, C#, ASP.NET Core, Java, Node.js, Microsoft Azure services...**
 
