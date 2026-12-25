@@ -47,7 +47,7 @@ Público: **3 pessoas**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/10-azure-app-configuration/).
 
-![Azure App Configuration 1](img/22-escalando-aks/renicius-ana-01.jpeg)
+![Azure App Configuration 1](img/10-azure-app-configuration/)
 
 ---
 
@@ -99,7 +99,18 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/14-
 
 ---
 
-16
+EXTERNAL ENTRA ID
+
+
+Para acessar todas as fotos desta apresentação clique neste [**link**](img/14-dapr-microservices/).
+
+![External Entra ID 1](img/14-dapr-microservices/dapr-microservices-01.jpeg)
+
+![External Entra ID 2](img/14-dapr-microservices/dapr-microservices-02.jpeg)
+
+2
+
+5
 
 ---
 
