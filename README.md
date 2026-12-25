@@ -118,15 +118,15 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/20-
 
 Palestrante: **Nagib Sabbag Filho (Microsoft MVP)**
 
-Tecnologias e tópicos abordados: **xxxxxxxx**
+Tecnologias e tópicos abordados: **Terraform, Azure DevOps, Azure Pipelines, Infra as Code (IaC), DevOps, DevSecOps, Microsoft Azure services, Azure VMs, Azure App Service, Azure Kubernetes Service, Linux...**
 
-Público: **?? pessoas**
+Público: **7 pessoas**
 
-Para acessar todas as fotos desta apresentação clique neste [**link**](img/01-managed-identity/).
+Para acessar todas as fotos desta apresentação clique neste [**link**](img/21-terraform/).
 
-![Managed Identity 1](img/01-managed-identity/managed-identity-28.jpg)
+![Terraform 1](img/21-terraform/nagib-06.jpeg)
 
-![Managed Identity 2](img/01-managed-identity/managed-identity-21.jpg)
+![Terraform 2](img/21-terraform/nagib-17.jpeg)
 
 ---
 
