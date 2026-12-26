@@ -57,9 +57,9 @@ Público: **?? pessoas**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/06-cloud-native-event-driven/).
 
-![KEDA RabbitMQ 1](img/04-keda-rabbitmq/keda-rabbitmq-05.jpeg)
+![Cloud Native Event-Driven 1](img/04-keda-rabbitmq/keda-rabbitmq-05.jpeg)
 
-![KEDA RabbitMQ 2](img/04-keda-rabbitmq/keda-rabbitmq-06.jpeg)
+![Cloud Native Event-Driven 2](img/04-keda-rabbitmq/keda-rabbitmq-06.jpeg)
 
 ---
 
