@@ -67,7 +67,7 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/06-
 
 Palestrante: **Márcio Nizzola (Microsoft MVP, Docker Captain, MTAC)**
 
-Tecnologias e tópicos abordados: **Containers, Microservices, Mensageria, Kubernetes, RabbitMQ, Azure Kubernetes Service, Linux, Event-Driven Architecture, Tecnologias Cloud Native...**
+Tecnologias e tópicos abordados: **Inteligência Artificial, Microsoft Foundry, Agents, Foundry Hosted Agents, Containers, Visual Studio Code, Docker, Containers, Microsoft Azure, LLMs, Azure Container Registry, Application Insights, Azure Monitor, OpenTelemetry, Grafana, .NET, C#...**
 
 Público: **13 pessoas**
 
