@@ -11,9 +11,14 @@ Fotos e informações das apresentações da trilha de Cloud &amp; Developer do 
 
 Palestrante: **Gustavo Bellini Bigardi (Microsoft MVP)**
 
-3
 
-6
+Público: **?? pessoas**
+
+Para acessar todas as fotos desta apresentação clique neste [**link**](img/02-finops/).
+
+![FinOps 1](img/02-finops/finops-03.jpeg)
+
+![FinOps 2](img/02-finops/finops-06.jpeg)
 
 ---
 
