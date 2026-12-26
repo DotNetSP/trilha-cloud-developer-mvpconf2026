@@ -11,8 +11,9 @@ Fotos e informações das apresentações da trilha de Cloud &amp; Developer do 
 
 Palestrante: **Gustavo Bellini Bigardi (Microsoft MVP)**
 
+Tecnologias e tópicos abordados: **??????????? Containers, Microservices, Mensageria, Kubernetes, KEDA, Azure Kubernetes Service, RabbitMQ, Linux, Azure Monitor...**
 
-Público: **?? pessoas**
+Público: **6 pessoas**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/02-finops/).
 
