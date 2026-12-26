@@ -51,15 +51,15 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/04-
 
 Palestrante: **Luiz Carlos Faria (Microsoft MVP, Docker Captain, MTAC)**
 
-Tecnologias e tópicos abordados: **??????????????? Containers, Microservices, Mensageria, Kubernetes, KEDA, Azure Kubernetes Service, RabbitMQ, Linux, Azure Monitor...**
+Tecnologias e tópicos abordados: **Containers, Microservices, Mensageria, Kubernetes, RabbitMQ, Azure Kubernetes Service, Linux, Event-Driven Architecture, Tecnologias Cloud Native...**
 
-Público: **?? pessoas**
+Público: **14 pessoas**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/06-cloud-native-event-driven/).
 
-![Cloud Native Event-Driven 1](img/04-keda-rabbitmq/keda-rabbitmq-05.jpeg)
+![Cloud Native Event-Driven 1](img/06-cloud-native-event-driven/cloud-native-event-driven-21.jpeg)
 
-![Cloud Native Event-Driven 2](img/04-keda-rabbitmq/keda-rabbitmq-06.jpeg)
+![Cloud Native Event-Driven 2](img/06-cloud-native-event-driven/cloud-native-event-driven-02.jpg)
 
 ---
 
