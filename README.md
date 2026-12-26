@@ -63,7 +63,20 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/06-
 
 ---
 
-7
+### Containers, Azure Monitor, App Insights: o que tudo isso tem a ver com IA?
+
+Palestrante: **Márcio Nizzola (Microsoft MVP, Docker Captain, MTAC)**
+
+Tecnologias e tópicos abordados: **Containers, Microservices, Mensageria, Kubernetes, RabbitMQ, Azure Kubernetes Service, Linux, Event-Driven Architecture, Tecnologias Cloud Native...**
+
+Público: **13 pessoas**
+
+Para acessar todas as fotos desta apresentação clique neste [**link**](img/07-azure-ia/).
+
+![Cloud Native Event-Driven 1](img/06-cloud-native-event-driven/cloud-native-event-driven-21.jpeg)
+
+![Cloud Native Event-Driven 2](img/06-cloud-native-event-driven/cloud-native-event-driven-02.jpg)
+
 
 ---
 
