@@ -47,7 +47,19 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/04-
 
 ---
 
-6
+### Construindo Aplicações Cloud Native com Event-Driven Architecture
+
+Palestrante: **Luiz Carlos Faria (Microsoft MVP, Docker Captain, MTAC)**
+
+Tecnologias e tópicos abordados: **??????????????? Containers, Microservices, Mensageria, Kubernetes, KEDA, Azure Kubernetes Service, RabbitMQ, Linux, Azure Monitor...**
+
+Público: **?? pessoas**
+
+Para acessar todas as fotos desta apresentação clique neste [**link**](img/06-cloud-native-event-driven/).
+
+![KEDA RabbitMQ 1](img/04-keda-rabbitmq/keda-rabbitmq-05.jpeg)
+
+![KEDA RabbitMQ 2](img/04-keda-rabbitmq/keda-rabbitmq-06.jpeg)
 
 ---
 
