@@ -73,10 +73,9 @@ Público: **13 pessoas**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/07-azure-ia/).
 
-![Cloud Native Event-Driven 1](img/06-cloud-native-event-driven/cloud-native-event-driven-21.jpeg)
+![Azure IA 1](img/07-azure-ia/azure-ia-05.jpeg)
 
-![Cloud Native Event-Driven 2](img/06-cloud-native-event-driven/cloud-native-event-driven-02.jpg)
-
+![Azure IA 2](img/07-azure-ia/azure-ia-09.jpeg)
 
 ---
 
