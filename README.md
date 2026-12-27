@@ -3,6 +3,19 @@ Fotos e informações das apresentações da trilha de Cloud &amp; Developer do 
 
 ---
 
+## Informações sobre o Evento
+
+Nome do Evento: **MVP Conference 2026 - Trilha Cloud &amp; Developer**
+
+Coordenadores:
+- **Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APIsec U Ambassador, MTAC)**
+- **Diego Matos (Microsoft MVP)**
+- **Milton Camara Gomes (Microsoft MVP)**
+- **Vinicius Moura (Microsoft MVP)**
+- **Carlos Machel (Microsoft MVP)**
+
+---
+
 1
 
 ---
