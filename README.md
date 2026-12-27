@@ -7,12 +7,22 @@ Fotos e informações das apresentações da trilha de Cloud &amp; Developer do 
 
 Nome do Evento: **MVP Conference 2026 - Trilha Cloud &amp; Developer**
 
+Data: **26/09/2026 (sábado)**
+
 Coordenadores:
 - **Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APIsec U Ambassador, MTAC)**
 - **Diego Matos (Microsoft MVP)**
 - **Milton Camara Gomes (Microsoft MVP)**
 - **Vinicius Moura (Microsoft MVP)**
 - **Carlos Machel (Microsoft MVP)**
+
+Público total (estimativa): **?? pessoas**
+
+Local: **UNIP Campus Paraíso/Vergueiro - Rua Vergueiro, 1211 - Aclimação, São Paulo - SP**
+
+Redes sociais: [**Instagram**](https://www.instagram.com/p/DNgsbzFxyY4/)
+
+Tecnologias e tópicos abordados: **?????????????????????????????????? Azure API Management, API Gateways, Azure App Service, Azure Arc, Azure Backup, Azure Container Apps, Azure Cost Management, Azure DevOps, Azure Front Door, Azure Functions, Azure Key Vault, Azure Kubernetes Service, Azure Local, Azure Managed Identities, Azure Application Insights, Azure Monitor, Azure Networking, Azure Pipelines, Azure Service Bus, Azure Storage, Azure VMs, Azure VMware Solution, Azure Well-Architected Framework, Billing Scopes, Blue-Green Deployments, .NET, ASP.NET Core, C#, Carbon Optimization, Cloud Computing, Containers, Cybersecurity, Defender, DevOps, Docker, Event-Driven Architecture, FinOps, GitHub Actions, GreenOps, Infrastructure as Code (IaC), Inteligência Artificial, Java, Kubernetes, Linux, Managed Identity, MCP, Messaging, Microservices, Microsoft Azure, Microsoft Cloud for Sustainability, Microsoft Entra ID, Microsoft Entra Private Access, OpenAPI, Redis, REST APIs, Segurança em APIs, Serverless, SOAP XML, SQL Server, Terraform, TypeScript, VPN, Web Application Firewall, Windows, Windows Server...**
 
 ---
 
