@@ -145,15 +145,15 @@ Palestrante: **Luiz Carlos Faria (Microsoft MVP, Docker Captain, MTAC)**
 
 xxxxxxxxxxxxxxxx
 
-Tecnologias e tópicos abordados: **Containers, Microservices, Mensageria, Kubernetes, RabbitMQ, Azure Kubernetes Service, Linux, Event-Driven Architecture, Tecnologias Cloud Native, .NET, C#, ASP.NET Core...**
+Tecnologias e tópicos abordados: **Containers, Microservices, Mensageria, Kubernetes, RabbitMQ, Azure Kubernetes Service, Linux, Engenharia de Software, Arquitetura de Software, Tecnologias Cloud Native, .NET, C#, ASP.NET Core...**
 
-Público: **14 pessoas**
+Público: **?? pessoas**
 
-Para acessar todas as fotos desta apresentação clique neste [**link**](img/06-cloud-native-event-driven/).
+Para acessar todas as fotos desta apresentação clique neste [**link**](img/13-cloud-native-bootstrappers/).
 
-![Cloud Native Event-Driven 1](img/06-cloud-native-event-driven/cloud-native-event-driven-21.jpeg)
+![Cloud Native Bootstrappers 1](img/13-cloud-native-bootstrappers/cloud-native-bootstrappers-01.jpg)
 
-![Cloud Native Event-Driven 2](img/06-cloud-native-event-driven/cloud-native-event-driven-02.jpg)
+![Cloud Native Bootstrappers 2](img/13-cloud-native-bootstrappers/cloud-native-bootstrappers-02.jpg)
 
 
 ---
