@@ -51,7 +51,7 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/04-
 
 Palestrante: **Luiz Carlos Faria (Microsoft MVP, Docker Captain, MTAC)**
 
-Tecnologias e tópicos abordados: **Containers, Microservices, Mensageria, Kubernetes, RabbitMQ, Azure Kubernetes Service, Linux, Event-Driven Architecture, Tecnologias Cloud Native, .NET, C#, ASP.NET Core...**
+Tecnologias e tópicos abordados: **Containers, Docker, Microservices, Mensageria, Kubernetes, RabbitMQ, Azure Kubernetes Service, Linux, Event-Driven Architecture, Tecnologias Cloud Native, .NET, C#, ASP.NET Core...**
 
 Público: **14 pessoas**
 
@@ -143,9 +143,7 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/11-
 
 Palestrante: **Luiz Carlos Faria (Microsoft MVP, Docker Captain, MTAC)**
 
-xxxxxxxxxxxxxxxx
-
-Tecnologias e tópicos abordados: **Containers, Microservices, Mensageria, Kubernetes, RabbitMQ, Azure Kubernetes Service, Linux, Engenharia de Software, Arquitetura de Software, Tecnologias Cloud Native, .NET, C#, ASP.NET Core...**
+Tecnologias e tópicos abordados: **Containers, Docker, Microservices, Mensageria, Kubernetes, RabbitMQ, Azure Kubernetes Service, Linux, Engenharia de Software, Arquitetura de Software, Tecnologias Cloud Native, .NET, C#, ASP.NET Core...**
 
 Público: **?? pessoas**
 
