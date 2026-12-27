@@ -145,7 +145,7 @@ Palestrante: **Luiz Carlos Faria (Microsoft MVP, Docker Captain, MTAC)**
 
 Tecnologias e tópicos abordados: **Containers, Docker, Microservices, Mensageria, Kubernetes, RabbitMQ, Azure Kubernetes Service, Linux, Engenharia de Software, Arquitetura de Software, Tecnologias Cloud Native, .NET, C#, ASP.NET Core...**
 
-Público: **?? pessoas**
+Público: **7 pessoas**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/13-cloud-native-bootstrappers/).
 
