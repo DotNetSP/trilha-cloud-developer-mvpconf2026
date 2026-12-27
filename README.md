@@ -153,7 +153,6 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/13-
 
 ![Cloud Native Bootstrappers 2](img/13-cloud-native-bootstrappers/cloud-native-bootstrappers-02.jpg)
 
-
 ---
 
 ### Dapr + Microservices: descomplicando a implementação de aplicações com building blocks!
