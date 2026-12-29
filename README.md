@@ -182,26 +182,19 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/11-
 
 ---
 
-
-
 ### Azure quase de graça: como publicar sem gastar uma fortuna
 
 Palestrante: **Rodrigo Tavares (Microsoft MVP)**
 
-Tecnologias e tópicos abordados: **????????????? Azure Front Door, Load Balancing, CDN Azure Web Application Firewall, Segurança, Azure VMs, Azure App Service, Azure Regions, RBAC, Azure Private Links, Infraestrutura em Nuvem,  Azure Well-Architected Framework, Ataques de DDoS, Health Checks, Session Affinity, Rate Limit, Bicep, ARM templates...**
+Tecnologias e tópicos abordados: **Azure Functions, Azure Storage, Azure App Service, Static Web Apps, Azure Container Apps, Azure Monitor, Application Insights, Log Analytics, Azure SQL, Azure Cosmos DB, FinOps, Observabilidade, Desenvolvimento Web...**
 
 Público: **9 pessoas**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/12-azure-quase-graca/).
 
-![Azure Front Door 1](img/18-front-door/rodrigo-front-door-01.jpeg)
+![Azure quase de graça 1](img/12-azure-quase-graca/azure-quase-graca-05.jpeg)
 
-![Azure Front Door 2](img/18-front-door/rodrigo-front-door-03.jpeg)
-
-
-12
-
-??????????????????????????????????
+![Azure quase de graça 2](img/12-azure-quase-graca/azure-quase-graca-01.jpeg)
 
 ---
 
