@@ -121,6 +121,13 @@ Palestrante: **Fábio Araújo**
 Tecnologias e tópicos abordados: **Azure Functions, GitHub Actions, Testes de Integração, Testes de Unidade, .NET, C#, xUnit, Desenvolvimento Serverless...**
 
 ??????????????????????????????????
+Público: **?? pessoas**
+
+Para acessar todas as fotos desta apresentação clique neste [**link**](img/08-azure-functions-testes/).
+
+![OpenTelemetry 1](img/09-otel/otel-03.jpg)
+
+![OpenTelemetry 2](img/09-otel/otel-21.jpeg)
 
 ---
 
