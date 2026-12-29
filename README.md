@@ -86,7 +86,7 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/04-
 
 Palestrantes:
 - **Carlos Henrique Nogueira**
-- **Milton Camara (Microsoft MVP)**
+- **Milton Camara Gomes (Microsoft MVP)**
 
 5
 
@@ -281,7 +281,7 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/16-
 Palestrantes:
 - **Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APIsec U Ambassador, MTAC)**
 - **Vinicius Moura (Microsoft MVP)**
-- **Milton Camara (Microsoft MVP)**
+- **Milton Camara Gomes (Microsoft MVP)**
 
 Tecnologias e tópicos abordados: **Inteligência Artificial, Microsoft Foundry, Google Vertex, Grok, Kubernetes, Azure Kubernetes Service, Dapr, .NET, C#, Microservices, Cloud Native, CNCF, Arquitetura de Soluções, LLMs, Azure DevOps, CI/CD, DevOps, Docker, Docker Compose, OpenTelemetry, Grafana, Grafana Cloud, Tempo, Loki, Prometheus, Langfuse, Java, Javascript/Node, Python, Go, Rust...**
 
