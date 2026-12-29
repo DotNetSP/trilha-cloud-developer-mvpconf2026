@@ -114,7 +114,11 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/07-
 
 ---
 
-8
+### Testar o "intestável": estratégias de teste e CI/CD para Azure Functions
+
+Palestrante: **Fábio Araújo**
+
+Tecnologias e tópicos abordados: **Azure Functions, GitHub Actions, Testes de Integração, Testes de Unidade, .NET, C#, xUnit, Desenvolvimento Serverless...**
 
 ??????????????????????????????????
 
