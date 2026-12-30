@@ -149,7 +149,7 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/08-
 
 Palestrantes:
 - **Danrlei Souza (Grafana Champion)**
-- **Ezequiel de Souza Barros (DevOps Engineer)**
+- **Ezequiel de Souza Barros**
 
 Tecnologias e tópicos abordados: **OpenTelemetry, Grafana, Cloud Native, Kubernetes, Prometheus, Loki, Tempo, Observabilidade, Monitoramento, OpenTelemetry Collector...**
 
@@ -314,11 +314,13 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/18-
 
 ---
 
-### ??????? Implementando testes de integração para ambientes Kubernetes com kind + Azure DevOps
+### Trabalhando com Tecnologia no Exterior - Insights Úteis: Desenvolvimento, Cloud, IA, Remuneração, Cultura...
 
 Palestrante: **Renyo Borges**
 
-??????????????????????????????????
+Tecnologias e tópicos abordados: **Microsoft Azure, .NET, C#, ASP.NET Core, Engenharia de Software, Inteligência Artificial, DevOps, Containers, Kubernetes, Carreira, Cloud Computing, Remuneração, Cultura Organizacional...**
+
+????????????????????????????????
 
 ---
 
