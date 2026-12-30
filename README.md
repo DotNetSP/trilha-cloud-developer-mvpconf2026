@@ -317,7 +317,7 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/17-
 
 Palestrante: **Rodrigo Tavares (Microsoft MVP)**
 
-Tecnologias e tópicos abordados: **Azure Front Door, Load Balancing, CDN Azure Web Application Firewall, Segurança, Azure VMs, Azure App Service, Azure Regions, RBAC, Azure Private Links, Infraestrutura em Nuvem,  Azure Well-Architected Framework, Ataques de DDoS, Health Checks, Session Affinity, Rate Limit, Bicep, ARM templates...**
+Tecnologias e tópicos abordados: **Azure Front Door, Load Balancing, CDN, Azure Web Application Firewall, Segurança, Azure VMs, Azure App Service, Azure Regions, RBAC, Azure Private Links, Infraestrutura em Nuvem,  Azure Well-Architected Framework, Ataques de DDoS, Health Checks, Session Affinity, Rate Limit, Bicep, ARM templates...**
 
 Público: **6 pessoas (estimativa)**
 
