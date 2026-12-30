@@ -52,7 +52,7 @@ Palestrante: **Gustavo Bellini Bigardi (Microsoft MVP)**
 
 Tecnologias e tópicos abordados: **FinOps, Microsoft Azure, Cost Management, Budgets, Cost alerts, Cost analysis...**
 
-Público: **6 pessoas**
+Público: **6 pessoas (estimativa)**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/02-finops/).
 
@@ -68,7 +68,7 @@ Palestrante: **Murilo Beltrame**
 
 Tecnologias e tópicos abordados: **API Gateways, Microsoft Azure, Azure API Management, OpenAPI, GraphQL, gRPC, Cloud Computing, Governança de APIs, FinOps, DevOps, APIOps...**
 
-Público: **10 pessoas**
+Público: **10 pessoas (estimativa)**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/03-plataforma-apim/).
 
@@ -84,7 +84,7 @@ Palestrante: **Deivid Ferraz das Neves**
 
 Tecnologias e tópicos abordados: **Containers, Microservices, Mensageria, Kubernetes, KEDA, Azure Kubernetes Service, RabbitMQ, Linux, Azure Monitor...**
 
-Público: **6 pessoas**
+Público: **6 pessoas (estimativa)**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/04-keda-rabbitmq/).
 
@@ -100,7 +100,7 @@ Palestrantes:
 - **Carlos Henrique Nogueira**
 - **Milton Camara Gomes (Microsoft MVP)**
 
-Público: **?? pessoas**
+Público: **35 pessoas (estimativa)**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/05-apiops/).
 
@@ -114,7 +114,7 @@ Palestrante: **Luiz Carlos Faria (Microsoft MVP, Docker Captain, MTAC)**
 
 Tecnologias e tópicos abordados: **Containers, Docker, Microservices, Mensageria, Kubernetes, RabbitMQ, Azure Kubernetes Service, Linux, Event-Driven Architecture, Tecnologias Cloud Native, .NET, C#, ASP.NET Core...**
 
-Público: **14 pessoas**
+Público: **14 pessoas (estimativa)**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/06-cloud-native-event-driven/).
 
@@ -130,7 +130,7 @@ Palestrante: **Márcio Nizzola (Microsoft MVP, Docker Captain, MTAC)**
 
 Tecnologias e tópicos abordados: **Inteligência Artificial, Microsoft Foundry, Agents, Foundry Hosted Agents, Containers, Visual Studio Code, Docker, Containers, Microsoft Azure, LLMs, Azure Container Registry, Application Insights, Azure Monitor, OpenTelemetry, Grafana, .NET, C#...**
 
-Público: **13 pessoas**
+Público: **13 pessoas (estimativa)**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/07-azure-ia/).
 
@@ -146,7 +146,7 @@ Palestrante: **Fábio Araújo**
 
 Tecnologias e tópicos abordados: **Azure Functions, GitHub Actions, Testes de Integração, Testes de Unidade, .NET, C#, xUnit, Desenvolvimento Serverless...**
 
-Público: **13 pessoas**
+Público: **13 pessoas (estimativa)**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/08-azure-functions-testes/).
 
@@ -164,7 +164,7 @@ Palestrantes:
 
 Tecnologias e tópicos abordados: **OpenTelemetry, Grafana, Cloud Native, Kubernetes, Prometheus, Loki, Tempo, Observabilidade, Monitoramento, OpenTelemetry Collector...**
 
-Público: **17 pessoas**
+Público: **17 pessoas (estimativa)**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/09-otel/).
 
@@ -182,7 +182,7 @@ Palestrantes:
 
 Tecnologias e tópicos abordados: **Azure App Configuration, Gerenciamento de Configurações, Feature Flags, Azure Key Vault, Azure Well-Architected Framework, Azure App Configuration, .NET, C#, ASP.NET Core, Java, Node.js, Python, Cybersecurity...**
 
-Público: **3 pessoas**
+Público: **3 pessoas (estimativa)**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/10-azure-app-configuration/).
 
@@ -198,7 +198,7 @@ Palestrantes:
 
 Tecnologias e tópicos abordados: **Containers, Microservices, Mensageria, Kubernetes, KEDA, Azure Kubernetes Service, Azure Queue Storage, RabbitMQ, Apache Kafka, Azure Service Bus, Azure Event Hubs, Grafana, Prometheus, Azure Managed Grafana, Azure Managed Prometheus, k9s, Linux, Azure Monitor...**
 
-Público: **24 pessoas**
+Público: **24 pessoas (estimativa)**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/11-microservices-msg-keda/).
 
@@ -214,7 +214,7 @@ Palestrante: **Rodrigo Tavares (Microsoft MVP)**
 
 Tecnologias e tópicos abordados: **Azure Functions, Azure Storage, Azure App Service, Static Web Apps, Azure Container Apps, Azure Monitor, Application Insights, Log Analytics, Azure SQL, Azure Cosmos DB, FinOps, Observabilidade, Desenvolvimento Web...**
 
-Público: **9 pessoas**
+Público: **9 pessoas (estimativa)**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/12-azure-quase-graca/).
 
@@ -230,7 +230,7 @@ Palestrante: **Luiz Carlos Faria (Microsoft MVP, Docker Captain, MTAC)**
 
 Tecnologias e tópicos abordados: **Containers, Docker, Microservices, Mensageria, Kubernetes, RabbitMQ, Azure Kubernetes Service, Linux, Engenharia de Software, Arquitetura de Software, Tecnologias Cloud Native, .NET, C#, ASP.NET Core...**
 
-Público: **7 pessoas**
+Público: **7 pessoas (estimativa)**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/13-cloud-native-bootstrappers/).
 
@@ -248,7 +248,7 @@ Palestrantes:
 
 Tecnologias e tópicos abordados: **Microservices, Containers, Kubernetes, Cloud Computing, Cloud Native, Dapr, Docker, Engenharia de Software, Observabilidade, Monitoramento, Redis, PostgreSQL, Inteligência Artificial, .NET, C#, ASP.NET Core, Microsoft Azure, Grafana, Prometheus, Tempo, OpenTelemetry, Loki, Azure Container Apps, Java, Node.js, Python, Linux...**
 
-Público: **9 pessoas**
+Público: **9 pessoas (estimativa)**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/14-dapr-microservices/).
 
@@ -264,7 +264,7 @@ Palestrante: **João Paulo Antunes**
 
 Tecnologias e tópicos abordados: **Azure Key Vault, Gerenciamento de Secrets, RBAC, Azure App Configuration, Cybersecurity, .NET, C#, ASP.NET Core, Java, Node.js, Microsoft Azure services...**
 
-Público: **8 pessoas**
+Público: **8 pessoas (estimativa)**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/15-azure-key-vault/).
 
@@ -280,7 +280,7 @@ Palestrante: **Carlos Erutan Gomes Ferreira**
 
 Tecnologias e tópicos abordados: **Microsoft Entra External ID, Cybersecurity, Multifactor Authentication (MFA), Conditional Access, Microsoft Graph API, Autenticação, Autorização, Web Applications, JWT, .NET, C#, ASP.NET Core, Java, Node.js, Microsoft Azure services...**
 
-Público: **12 pessoas**
+Público: **12 pessoas (estimativa)**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/16-external-entra-id/).
 
@@ -299,7 +299,7 @@ Palestrantes:
 
 Tecnologias e tópicos abordados: **Inteligência Artificial, Microsoft Foundry, Google Vertex, Grok, Kubernetes, Azure Kubernetes Service, Dapr, .NET, C#, Microservices, Cloud Native, CNCF, Arquitetura de Soluções, LLMs, Azure DevOps, CI/CD, DevOps, Docker, Docker Compose, OpenTelemetry, Grafana, Grafana Cloud, Tempo, Loki, Prometheus, Langfuse, Java, Javascript/Node, Python, Go, Rust...**
 
-Público: **7 pessoas**
+Público: **7 pessoas (estimativa)**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/17-dapr-ia/).
 
@@ -315,7 +315,7 @@ Palestrante: **Rodrigo Tavares (Microsoft MVP)**
 
 Tecnologias e tópicos abordados: **Azure Front Door, Load Balancing, CDN Azure Web Application Firewall, Segurança, Azure VMs, Azure App Service, Azure Regions, RBAC, Azure Private Links, Infraestrutura em Nuvem,  Azure Well-Architected Framework, Ataques de DDoS, Health Checks, Session Affinity, Rate Limit, Bicep, ARM templates...**
 
-Público: **6 pessoas**
+Público: **6 pessoas (estimativa)**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/18-front-door/).
 
@@ -331,7 +331,7 @@ Palestrante: **Renyo Borges**
 
 Tecnologias e tópicos abordados: **Microsoft Azure, .NET, C#, ASP.NET Core, Engenharia de Software, Inteligência Artificial, DevOps, Containers, Kubernetes, Carreira, Cloud Computing, Remuneração, Cultura Organizacional...**
 
-Público: **4 pessoas**
+Público: **4 pessoas (estimativa)**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/19-ti-exterior/).
 
@@ -349,7 +349,7 @@ Palestrantes:
 
 Tecnologias e tópicos abordados: **Kubernetes, kind, Azure DevOps, Azure Pipelines, Git, .NET, Testes de Integração, Linux, DevOps, Testes de Software, Microsoft Azure, Cloud Native...**
 
-Público: **6 pessoas**
+Público: **6 pessoas (estimativa)**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/20-kind/).
 
@@ -365,7 +365,7 @@ Palestrante: **Nagib Sabbag Filho (Microsoft MVP)**
 
 Tecnologias e tópicos abordados: **Terraform, Azure DevOps, Azure Pipelines, Infra as Code (IaC), DevOps, DevSecOps, Microsoft Azure services, Azure VMs, Azure App Service, Azure Kubernetes Service, Linux...**
 
-Público: **7 pessoas**
+Público: **7 pessoas (estimativa)**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/21-terraform/).
 
@@ -383,7 +383,7 @@ Palestrantes:
 
 Tecnologias e tópicos abordados: **Azure Kubernetes Service, Kubernetes, Linux, Azure VMs, Azure Monitor, Containers, Observabilidade, DevOps, Infraestrutura em Nuvem, Cybersecurity...**
 
-Público: **3 pessoas**
+Público: **3 pessoas (estimativa)**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/22-escalando-aks/).
 
