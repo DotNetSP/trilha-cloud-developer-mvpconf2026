@@ -16,7 +16,7 @@ Coordenadores:
 - **Vinicius Moura (Microsoft MVP)**
 - **Carlos Machel (Microsoft MVP)**
 
-Público total (estimativa): **?? pessoas**
+Público total (estimativa): **257 pessoas**
 
 Local: **UNIP Campus Paraíso/Vergueiro - Rua Vergueiro, 1211 - Aclimação, São Paulo - SP**
 
@@ -36,7 +36,7 @@ Palestrantes:
 
 Tecnologias e tópicos abordados: **AI Gateways, APISIX, Inteligência Artificial, Cybersegurança, LLMs, Segurança, OpenBao, Azure APIM, Azure AI Gateway, Kong, Lite LLM, Grafana, OpenTelemetry, Prometheus, Kubernetes, Docker, Docker Compose, OpenTelemetry, Prometheus, Loki, Microsoft Foundry, Google Vertex, NVIDIA NeMo Guardrails, Langfuse...**
 
-Público: **35 pessoas (estimativa)**
+Público: **38 pessoas (estimativa)**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/01-ai-gateways/).
 
