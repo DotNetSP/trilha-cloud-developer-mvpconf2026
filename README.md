@@ -100,9 +100,15 @@ Palestrantes:
 - **Carlos Henrique Nogueira**
 - **Milton Camara Gomes (Microsoft MVP)**
 
+Tecnologias e tópicos abordados: **?????????? Containers, Docker, Microservices, Mensageria, Kubernetes, RabbitMQ, Azure Kubernetes Service, Linux, Event-Driven Architecture, Tecnologias Cloud Native, .NET, C#, ASP.NET Core...**
+
 Público: **35 pessoas (estimativa)**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/05-apiops/).
+
+![APIOps 1](img/05-apiops/apiops-12.png)
+
+![APIOps 2](img/04-keda-rabbitmq/keda-rabbitmq-06.jpeg)
 
 ??????????????????????????????????
 
