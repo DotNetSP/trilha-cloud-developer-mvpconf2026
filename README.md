@@ -66,7 +66,7 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/02-
 
 Palestrante: **Murilo Beltrame**
 
-Tecnologias e tópicos abordados: **API Gateways, Microsoft Azure, Azure API Management, OpenAPI, GraphQL, gRPC, Cloud Computing, Governança de APIs, FinOps, DevOps, APIOps...**
+Tecnologias e tópicos abordados: **API Gateways, Microsoft Azure, Azure API Management, APIs REST, Desenvolvimento Back-End, OpenAPI, GraphQL, gRPC, Cloud Computing, Governança de APIs, FinOps, DevOps, APIOps...**
 
 Público: **10 pessoas (estimativa)**
 
@@ -100,7 +100,7 @@ Palestrantes:
 - **Carlos Henrique Nogueira**
 - **Milton Camara Gomes (Microsoft MVP)**
 
-Tecnologias e tópicos abordados: **?????????? Containers, Docker, Microservices, Mensageria, Kubernetes, RabbitMQ, Azure Kubernetes Service, Linux, Event-Driven Architecture, Tecnologias Cloud Native, .NET, C#, ASP.NET Core...**
+Tecnologias e tópicos abordados: **APIOps, API Gateways, Microsoft Azure, Azure API Management, APIs REST, Desenvolvimento Back-End, Azure DevOps, Azure Pipelines, GitHub Actions, Git, OpenAPI, GraphQL, gRPC, SOAP XML, Cloud Computing, Governança de APIs, FinOps, DevOps...**
 
 Público: **35 pessoas (estimativa)**
 
