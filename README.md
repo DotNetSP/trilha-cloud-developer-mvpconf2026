@@ -34,7 +34,7 @@ Palestrantes:
 - **Carlos Henrique Nogueira**
 - **Carlos Machel (Microsoft MVP)**
 
-Tecnologias e tópicos abordados: **????? FinOps, Microsoft Azure, Cost Management, Budgets, Cost alerts, Cost analysis...**
+Tecnologias e tópicos abordados: **AI Gateways, APISIX, Inteligência Artificial, Cybersegurança, LLMs, Segurança, OpenBao, Azure APIM, Azure AI Gateway, Kong, Lite LLM, Grafana, OpenTelemetry, Prometheus, Kubernetes, Docker, Docker Compose, OpenTelemetry, Prometheus, Loki, Microsoft Foundry, Google Vertex, NVIDIA NeMo Guardrails, Langfuse...**
 
 Público: **35 pessoas (estimativa)**
 
