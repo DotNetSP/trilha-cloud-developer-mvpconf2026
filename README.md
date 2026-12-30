@@ -320,7 +320,13 @@ Palestrante: **Renyo Borges**
 
 Tecnologias e tópicos abordados: **Microsoft Azure, .NET, C#, ASP.NET Core, Engenharia de Software, Inteligência Artificial, DevOps, Containers, Kubernetes, Carreira, Cloud Computing, Remuneração, Cultura Organizacional...**
 
-????????????????????????????????
+Público: **4 pessoas**
+
+Para acessar todas as fotos desta apresentação clique neste [**link**](img/19-ti-exterior/).
+
+![Azure Front Door 1](img/19-ti-exterior/ti-exterior-04.jpeg)
+
+![Azure Front Door 2](img/19-ti-exterior/ti-exterior-01.jpeg)
 
 ---
 
