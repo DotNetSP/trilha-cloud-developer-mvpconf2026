@@ -36,7 +36,7 @@ Palestrantes:
 
 Tecnologias e tópicos abordados: **????? FinOps, Microsoft Azure, Cost Management, Budgets, Cost alerts, Cost analysis...**
 
-Público: **40 pessoas (estimativa)**
+Público: **35 pessoas (estimativa)**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/01-ai-gateways/).
 
