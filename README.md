@@ -60,12 +60,15 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/02-
 
 Palestrante: **Murilo Beltrame**
 
-Tecnologias e tópicos abordados: **API Gateways, Microsoft Azure, Azure API Management, OpenAPI, GraphQL, gRPC
+Tecnologias e tópicos abordados: **API Gateways, Microsoft Azure, Azure API Management, OpenAPI, GraphQL, gRPC, Cloud Computing, Governança de APIs, FinOps, DevOps, APIOps...**
 
+Público: **10 pessoas**
 
-???????????????FinOps, Microsoft Azure, Cost Management, Budgets, Cost alerts, Cost analysis...**
+Para acessar todas as fotos desta apresentação clique neste [**link**](img/03-plataforma-apim/).
 
-??????????????????????????????????
+![Plataforma APIM 1](img/03-plataforma-apim/plataforma-apim-09.png)
+
+![Plataforma APIM 2](img/03-plataforma-apim/plataforma-apim-04.jpeg)
 
 ---
 
