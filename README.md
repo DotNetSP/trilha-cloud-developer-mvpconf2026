@@ -339,9 +339,9 @@ Público: **4 pessoas (estimativa)**
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/19-ti-exterior/).
 
-![Azure Front Door 1](img/19-ti-exterior/ti-exterior-04.jpeg)
+![TI no Exterior 1](img/19-ti-exterior/ti-exterior-04.jpeg)
 
-![Azure Front Door 2](img/19-ti-exterior/ti-exterior-01.jpeg)
+![TI no Exterior 2](img/19-ti-exterior/ti-exterior-01.jpeg)
 
 ---
 
