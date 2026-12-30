@@ -34,7 +34,15 @@ Palestrantes:
 - **Carlos Henrique Nogueira**
 - **Carlos Machel (Microsoft MVP)**
 
-1
+Tecnologias e tópicos abordados: **????? FinOps, Microsoft Azure, Cost Management, Budgets, Cost alerts, Cost analysis...**
+
+Público: **40 pessoas (estimativa)**
+
+Para acessar todas as fotos desta apresentação clique neste [**link**](img/01-ai-gateways/).
+
+![AI Gateways 1](img/01-ai-gateways/ai-gateways-03.jpeg)
+
+![FinOps 2](img/02-finops/finops-06.jpeg)
 
 ??????????????????????????????????
 
